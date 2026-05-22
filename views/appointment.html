@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthBridge</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+<img src="/logo.png">
+</div>
+
+<div class="menu">
+<a href="/">Home</a>
+<a href="/register">Register</a>
+<a href="/doctor">Doctors</a>
+<a href="/appointment">Book Appointment</a>
+</div>
+
+<div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+</div>
+
+<div class="dropdown" id="dropdownMenu">
+<a href="/appointments">View Appointments</a>
+<a href="/logout">Logout</a>
+</div>
+
+
+<div class="container">
+
+<h1>Book Appointment</h1>
+
+<div class="appointment-card">
+
+<form action="/book-appointment" method="POST">
+
+<label>Patient Name</label>
+<input type="text" name="patientName" required>
+
+<label>Doctor Name</label>
+<input type="text" name="doctorName" required>
+
+<label>Date</label>
+<input type="date" name="date" required>
+
+<label>Time</label>
+<input type="time" name="time" required>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<div class="footer">
+<p>© 2026 HealthBridge. All rights reserved.</p>
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

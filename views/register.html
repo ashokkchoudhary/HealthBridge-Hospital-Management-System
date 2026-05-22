@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthBridge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+
+<div class="logo">
+<img src="/logo.png" alt="HealthBridge">
+</div>
+
+<div class="menu">
+<a href="/">Home</a>
+<a href="/register">Register</a>
+<a href="/doctor">Doctors</a>
+<a href="/appointment">Book Appointment</a>
+</div>
+
+<div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+</div>
+
+<div class="dropdown" id="dropdownMenu">
+
+<a href="/appointments">View Appointments</a>
+
+<a href="/logout">Logout</a>
+
+</div>
+
+
+<div class="container">
+
+<h1>Patient Registration</h1>
+
+<div class="card">
+
+<form action="/register" method="POST">
+
+<label>Name</label>
+<input type="text" name="name" id="name">
+<span id="nameError" class="error"></span>
+
+<label>Email</label>
+<input type="text" name="email" id="email">
+<span id="emailError" class="error"></span>
+
+<label>Phone</label>
+<input type="text" name="phone" id="phone">
+<span id="phoneError" class="error"></span>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<h2>Registered Patients</h2>
+
+<table id="patientTable">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+
+<!-- Footer -->
+<div class="footer">
+
+<p>© 2026 HealthBridge. All rights reserved.</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
