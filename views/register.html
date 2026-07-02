@@ -2,95 +2,197 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HealthBridge</title>
-<link rel="stylesheet" href="style.css">
+
+<title>HealthBridge | Patient Registration</title>
+
+<link rel="stylesheet" href="/style.css">
+
 </head>
 
 <body>
 
-<!-- Navbar -->
 <div class="navbar">
 
-<div class="logo">
-<img src="/logo.png" alt="HealthBridge">
-</div>
+    <div class="logo">
 
-<div class="menu">
-<a href="/">Home</a>
-<a href="/register">Register</a>
-<a href="/doctor">Doctors</a>
-<a href="/appointment">Book Appointment</a>
-</div>
+        <img src="/images/logo.png" alt="HealthBridge">
 
-<div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </div>
+
+    <div class="menu">
+
+        <a href="/">Dashboard</a>
+        <a href="/register">Patients</a>
+        <a href="/doctor">Doctors</a>
+        <a href="/appointment">Book Appointment</a>
+        <a href="/appointments">Manage Appointments</a>
+        <a href="/ai">AI Assistant</a>
+
+    </div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+
+        ☰
+
+    </div>
 
 </div>
 
 <div class="dropdown" id="dropdownMenu">
 
-<a href="/appointments">View Appointments</a>
-
-<a href="/logout">Logout</a>
+    <a href="#" onclick="logout()">Logout</a>
 
 </div>
-
 
 <div class="container">
 
-<h1>Patient Registration</h1>
+    <h1>Patient Registration</h1>
 
-<div class="card">
+    <div class="card">
 
-<form action="/register" method="POST">
+        <form id="registerForm">
 
-<label>Name</label>
-<input type="text" name="name" id="name">
-<span id="nameError" class="error"></span>
+            <label>Full Name</label>
 
-<label>Email</label>
-<input type="text" name="email" id="email">
-<span id="emailError" class="error"></span>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Full Name"
+                required
+            >
 
-<label>Phone</label>
-<input type="text" name="phone" id="phone">
-<span id="phoneError" class="error"></span>
+            <span id="nameError" class="error"></span>
 
-<button type="submit">Register</button>
+            <label>Email</label>
 
-</form>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email Address"
+                required
+            >
+
+            <span id="emailError" class="error"></span>
+
+            <label>Phone</label>
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="Enter 10 Digit Phone Number"
+                required
+            >
+
+            <span id="phoneError" class="error"></span>
+
+            <label>Age</label>
+
+            <input
+                type="number"
+                id="age"
+                min="1"
+                max="120"
+                required
+            >
+
+            <label>Gender</label>
+
+            <select id="gender" required>
+
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+
+            </select>
+
+            <label>Blood Group</label>
+
+            <select id="bloodGroup" required>
+
+                <option value="">Select Blood Group</option>
+
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+
+            </select>
+
+            <label>Address</label>
+
+            <textarea
+                id="address"
+                rows="4"
+                placeholder="Enter Address"
+                required
+            ></textarea>
+
+            <button type="submit">
+
+                Register Patient
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Registered Patients</h2>
+
+        <input
+            type="text"
+            id="searchPatient"
+            placeholder="Search Patient..."
+        >
+
+        <table id="patientTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Blood Group</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </div>
 
 </div>
 
-
-<div class="card">
-
-<h2>Registered Patients</h2>
-
-<table id="patientTable">
-
-<tr>
-<th>Name</th>
-<th>Email</th>
-<th>Phone</th>
-</tr>
-
-</table>
-
-</div>
-
-</div>
-
-
-<!-- Footer -->
 <div class="footer">
 
-<p>© 2026 HealthBridge. All rights reserved.</p>
+<p>© 2026 HealthBridge. All Rights Reserved.</p>
 
 </div>
 
-<script src="script.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/search.js"></script>
+<script src="/js/register.js"></script>
 
 </body>
+
 </html>

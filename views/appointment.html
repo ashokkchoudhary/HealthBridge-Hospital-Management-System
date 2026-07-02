@@ -2,71 +2,123 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HealthBridge</title>
+
+<title>HealthBridge | Book Appointment</title>
+
 <link rel="stylesheet" href="/style.css">
+
 </head>
 
 <body>
 
 <div class="navbar">
 
-<div class="logo">
-<img src="/logo.png">
-</div>
+    <div class="logo">
 
-<div class="menu">
-<a href="/">Home</a>
-<a href="/register">Register</a>
-<a href="/doctor">Doctors</a>
-<a href="/appointment">Book Appointment</a>
-</div>
+        <img src="/images/logo.png" alt="HealthBridge">
 
-<div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </div>
+
+    <div class="menu">
+
+        <a href="/">Dashboard</a>
+        <a href="/register">Patients</a>
+        <a href="/doctor">Doctors</a>
+        <a href="/appointment">Book Appointment</a>
+        <a href="/appointments">Manage Appointments</a>
+        <a href="/ai">AI Assistant</a>
+
+    </div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+
+        ☰
+
+    </div>
 
 </div>
 
 <div class="dropdown" id="dropdownMenu">
-<a href="/appointments">View Appointments</a>
-<a href="/logout">Logout</a>
-</div>
 
+    <a href="#" onclick="logout()">Logout</a>
+
+</div>
 
 <div class="container">
 
-<h1>Book Appointment</h1>
+    <h1>Book Appointment</h1>
 
-<div class="appointment-card">
+    <div class="appointment-card">
 
-<form action="/book-appointment" method="POST">
+        <form id="appointmentForm">
 
-<label>Patient Name</label>
-<input type="text" name="patientName" required>
+            <label>Patient Name</label>
 
-<label>Doctor Name</label>
-<input type="text" name="doctorName" required>
+            <input
+                type="text"
+                id="patientName"
+                placeholder="Enter Patient Name"
+                required
+            >
 
-<label>Date</label>
-<input type="date" name="date" required>
+            <label>Patient Email</label>
 
-<label>Time</label>
-<input type="time" name="time" required>
+            <input
+                type="email"
+                id="patientEmail"
+                placeholder="Enter Patient Email"
+                required
+            >
 
-<button type="submit">Book Appointment</button>
+            <label>Doctor</label>
 
-</form>
+            <select id="doctorName" required>
+
+                <option value="">Select Doctor</option>
+
+            </select>
+
+            <label>Date</label>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+            <label>Time</label>
+
+            <input
+                type="time"
+                id="time"
+                required
+            >
+
+            <button type="submit">
+
+                Book Appointment
+
+            </button>
+
+        </form>
+
+    </div>
 
 </div>
-
-</div>
-
 
 <div class="footer">
-<p>© 2026 HealthBridge. All rights reserved.</p>
+
+    <p>© 2026 HealthBridge. All Rights Reserved.</p>
+
 </div>
 
-<script src="/script.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/appointment.js"></script>
 
 </body>
+
 </html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HealthBridge | AI Health Assistant</title>
+
+<link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="logo">
+
+        <img src="/images/logo.png" alt="HealthBridge">
+
+    </div>
+
+    <div class="menu">
+
+        <a href="/">Dashboard</a>
+
+        <a href="/register">Patients</a>
+
+        <a href="/doctor">Doctors</a>
+
+        <a href="/appointment">Book Appointment</a>
+
+        <a href="/appointments">Manage Appointments</a>
+
+        <a href="/ai">AI Assistant</a>
+
+    </div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+
+        ☰
+
+    </div>
+
+</div>
+
+<div class="dropdown" id="dropdownMenu">
+
+    <a href="#" onclick="logout()">Logout</a>
+
+</div>
+
+<div class="container">
+
+    <h1>AI Health Assistant</h1>
+
+    <div class="ai-card">
+
+        <label>Ask any general health question</label>
+
+        <textarea
+            id="question"
+            rows="6"
+            placeholder="Example: What are the symptoms of Vitamin B12 deficiency?"
+        ></textarea>
+
+        <button onclick="askAI()">
+
+            Ask AI
+
+        </button>
+
+        <div id="answer">
+
+            AI response will appear here...
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="loader">
+
+    <div class="loader-circle"></div>
+
+</div>
+
+<div class="footer">
+
+    <p>© 2026 HealthBridge. All Rights Reserved.</p>
+
+</div>
+
+<script src="/js/common.js"></script>
+<script src="/js/ai.js"></script>
+
+</body>
+
+</html>

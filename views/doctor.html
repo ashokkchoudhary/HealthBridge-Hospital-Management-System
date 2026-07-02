@@ -2,51 +2,81 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HealthBridge</title>
+
+<title>HealthBridge | Doctors</title>
+
 <link rel="stylesheet" href="/style.css">
+
 </head>
 
 <body>
 
 <div class="navbar">
 
-<div class="logo">
-<img src="/logo.png" alt="HealthBridge">
-</div>
+    <div class="logo">
 
-<div class="menu">
-<a href="/">Home</a>
-<a href="/register">Register</a>
-<a href="/doctor">Doctors</a>
-<a href="/appointment">Book Appointment</a>
-</div>
+        <img src="/images/logo.png" alt="HealthBridge">
 
-<div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </div>
+
+    <div class="menu">
+
+        <a href="/">Dashboard</a>
+        <a href="/register">Patients</a>
+        <a href="/doctor">Doctors</a>
+        <a href="/appointment">Book Appointment</a>
+        <a href="/appointments">Manage Appointments</a>
+        <a href="/ai">AI Assistant</a>
+
+    </div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+
+        ☰
+
+    </div>
 
 </div>
 
 <div class="dropdown" id="dropdownMenu">
-<a href="/appointments">View Appointments</a>
-<a href="/logout">Logout</a>
+
+    <a href="#" onclick="logout()">Logout</a>
+
 </div>
 
 <div class="container">
 
-<h1>Our Doctors</h1>
+    <h1>Our Doctors</h1>
 
-<div class="doctor-grid" id="doctor-table-body">
+    <input
+        type="text"
+        id="searchDoctor"
+        placeholder="Search Doctor by Name or Specialization"
+    >
 
-</div>
+    <div
+        class="doctor-grid"
+        id="doctorGrid"
+    >
+
+    </div>
 
 </div>
 
 <div class="footer">
-<p>© 2026 HealthBridge. All rights reserved.</p>
+
+    <p>© 2026 HealthBridge. All Rights Reserved.</p>
+
 </div>
 
-<script src="/script.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/search.js"></script>
+<script src="/js/doctor.js"></script>
 
 </body>
+
 </html>
