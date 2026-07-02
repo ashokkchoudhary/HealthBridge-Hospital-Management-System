@@ -21,16 +21,16 @@ async function loadDoctors() {
 
         doctorGrid.innerHTML = "";
 
-        data.doctors.forEach((doctor) => {
+        data.doctors.forEach((doctor, index) => {
 
             doctorGrid.innerHTML += `
 
             <div class="doctor-card">
 
                 <img
-                    src="/images/doctor.jpg"
+                    src="/images/doctor${index + 1}.png"
                     class="doctor-img"
-                    alt="Doctor"
+                    alt="${doctor.name}"
                 >
 
                 <h3>${doctor.name}</h3>
